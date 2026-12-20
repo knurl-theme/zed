@@ -766,7 +766,7 @@
       }
     },
     {
-      "name": "Knurl Plywood Light",
+      "name": "Knurl Brass Light",
       "appearance": "light",
       "style": {
         "border": "#d8dbdd",
@@ -1147,7 +1147,7 @@
       }
     },
     {
-      "name": "Knurl Plywood Dark",
+      "name": "Knurl Brass Dark",
       "appearance": "dark",
       "style": {
         "border": "#292d2f",
@@ -2290,7 +2290,7 @@
       }
     },
     {
-      "name": "Knurl Gouache Light",
+      "name": "Knurl Patina Light",
       "appearance": "light",
       "style": {
         "border": "#d8dbdb",
@@ -2671,7 +2671,7 @@
       }
     },
     {
-      "name": "Knurl Gouache Dark",
+      "name": "Knurl Patina Dark",
       "appearance": "dark",
       "style": {
         "border": "#282e2d",
