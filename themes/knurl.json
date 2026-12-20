@@ -155,7 +155,7 @@
         "accents": [
           "#9d1c00",
           "#1c5fc4",
-          "#4a4a4a",
+          "#016f63",
           "#ac3373",
           "#7c48b8",
           "#7f5d00",
@@ -253,16 +253,16 @@
             "font_style": "italic"
           },
           "property": {
-            "color": "#4a4a4a"
+            "color": "#016f63"
           },
           "namespace": {
-            "color": "#4c4c4c"
+            "color": "#00574d"
           },
           "module": {
-            "color": "#4c4c4c"
+            "color": "#00574d"
           },
           "variable.builtin": {
-            "color": "#4c4c4c",
+            "color": "#00574d",
             "font_style": "italic"
           },
           "keyword": {
@@ -557,7 +557,7 @@
         "accents": [
           "#ff8f79",
           "#6ba4fd",
-          "#c0c0c0",
+          "#06baa6",
           "#ed81b3",
           "#b991f3",
           "#cf9b10",
@@ -655,16 +655,16 @@
             "font_style": "italic"
           },
           "property": {
-            "color": "#c0c0c0"
+            "color": "#06baa6"
           },
           "namespace": {
-            "color": "#d1d1d1"
+            "color": "#89e0d1"
           },
           "module": {
-            "color": "#d1d1d1"
+            "color": "#89e0d1"
           },
           "variable.builtin": {
-            "color": "#d1d1d1",
+            "color": "#89e0d1",
             "font_style": "italic"
           },
           "keyword": {
@@ -959,7 +959,7 @@
         "accents": [
           "#825901",
           "#1c5fc4",
-          "#4b4b4b",
+          "#027064",
           "#ae3274",
           "#7c48b8",
           "#b13a00",
@@ -1057,16 +1057,16 @@
             "font_style": "italic"
           },
           "property": {
-            "color": "#4b4b4b"
+            "color": "#027064"
           },
           "namespace": {
-            "color": "#4c4c4c"
+            "color": "#00574d"
           },
           "module": {
-            "color": "#4c4c4c"
+            "color": "#00574d"
           },
           "variable.builtin": {
-            "color": "#4c4c4c",
+            "color": "#00574d",
             "font_style": "italic"
           },
           "keyword": {
@@ -1361,7 +1361,7 @@
         "accents": [
           "#d5a901",
           "#6ea6ff",
-          "#c2c2c2",
+          "#06baa6",
           "#ef83b5",
           "#bb92f5",
           "#f78669",
@@ -1459,16 +1459,16 @@
             "font_style": "italic"
           },
           "property": {
-            "color": "#c2c2c2"
+            "color": "#06baa6"
           },
           "namespace": {
-            "color": "#d1d1d1"
+            "color": "#89e0d1"
           },
           "module": {
-            "color": "#d1d1d1"
+            "color": "#89e0d1"
           },
           "variable.builtin": {
-            "color": "#d1d1d1",
+            "color": "#89e0d1",
             "font_style": "italic"
           },
           "keyword": {
@@ -1763,7 +1763,7 @@
         "accents": [
           "#294ecd",
           "#ad3a00",
-          "#4b4b4b",
+          "#016d61",
           "#ab2f71",
           "#9a3995",
           "#7e5b00",
@@ -1861,16 +1861,16 @@
             "font_style": "italic"
           },
           "property": {
-            "color": "#4b4b4b"
+            "color": "#016d61"
           },
           "namespace": {
-            "color": "#4c4c4c"
+            "color": "#00574d"
           },
           "module": {
-            "color": "#4c4c4c"
+            "color": "#00574d"
           },
           "variable.builtin": {
-            "color": "#4c4c4c",
+            "color": "#00574d",
             "font_style": "italic"
           },
           "keyword": {
@@ -2165,7 +2165,7 @@
         "accents": [
           "#8aadfe",
           "#f38959",
-          "#c1c1c1",
+          "#06baa6",
           "#ee82b4",
           "#dc87d6",
           "#d19c13",
@@ -2263,16 +2263,16 @@
             "font_style": "italic"
           },
           "property": {
-            "color": "#c1c1c1"
+            "color": "#06baa6"
           },
           "namespace": {
-            "color": "#d1d1d1"
+            "color": "#89e0d1"
           },
           "module": {
-            "color": "#d1d1d1"
+            "color": "#89e0d1"
           },
           "variable.builtin": {
-            "color": "#d1d1d1",
+            "color": "#89e0d1",
             "font_style": "italic"
           },
           "keyword": {
@@ -2566,12 +2566,12 @@
         "unreachable.border": "#63636340",
         "accents": [
           "#006a2e",
-          "#1f60c4",
-          "#4c4c4c",
+          "#b33b00",
+          "#027064",
           "#ad3374",
           "#7c4ab9",
           "#815e00",
-          "#b33b00"
+          "#1f60c5"
         ],
         "players": [
           {
@@ -2665,16 +2665,16 @@
             "font_style": "italic"
           },
           "property": {
-            "color": "#4c4c4c"
+            "color": "#027064"
           },
           "namespace": {
-            "color": "#4c4c4c"
+            "color": "#00574d"
           },
           "module": {
-            "color": "#4c4c4c"
+            "color": "#00574d"
           },
           "variable.builtin": {
-            "color": "#4c4c4c",
+            "color": "#00574d",
             "font_style": "italic"
           },
           "keyword": {
@@ -2688,16 +2688,16 @@
             "font_style": "italic"
           },
           "string": {
-            "color": "#b33b00"
+            "color": "#1f60c5"
           },
           "text.literal": {
-            "color": "#b33b00"
+            "color": "#1f60c5"
           },
           "string.special": {
-            "color": "#b33b00"
+            "color": "#1f60c5"
           },
           "string.regex": {
-            "color": "#b33b00",
+            "color": "#1f60c5",
             "font_style": "italic"
           },
           "number": {
@@ -2751,17 +2751,17 @@
             "color": "#5d4920"
           },
           "function": {
-            "color": "#1f60c4"
+            "color": "#b33b00"
           },
           "function.method": {
-            "color": "#294c84"
+            "color": "#7d3820"
           },
           "function.macro": {
-            "color": "#1f60c4",
+            "color": "#b33b00",
             "font_style": "italic"
           },
           "preproc": {
-            "color": "#1f60c4",
+            "color": "#b33b00",
             "font_style": "italic"
           },
           "attribute": {
@@ -2968,12 +2968,12 @@
         "unreachable.border": "#a1a1a140",
         "accents": [
           "#5cc678",
-          "#71a9ff",
-          "#c5c5c5",
+          "#f78c5b",
+          "#06baa6",
           "#f285b6",
           "#be95f8",
           "#d3a01d",
-          "#f68c5b"
+          "#72a9ff"
         ],
         "players": [
           {
@@ -3067,16 +3067,16 @@
             "font_style": "italic"
           },
           "property": {
-            "color": "#c5c5c5"
+            "color": "#06baa6"
           },
           "namespace": {
-            "color": "#d1d1d1"
+            "color": "#89e0d1"
           },
           "module": {
-            "color": "#d1d1d1"
+            "color": "#89e0d1"
           },
           "variable.builtin": {
-            "color": "#d1d1d1",
+            "color": "#89e0d1",
             "font_style": "italic"
           },
           "keyword": {
@@ -3090,16 +3090,16 @@
             "font_style": "italic"
           },
           "string": {
-            "color": "#f68c5b"
+            "color": "#72a9ff"
           },
           "text.literal": {
-            "color": "#f68c5b"
+            "color": "#72a9ff"
           },
           "string.special": {
-            "color": "#f68c5b"
+            "color": "#72a9ff"
           },
           "string.regex": {
-            "color": "#f68c5b",
+            "color": "#72a9ff",
             "font_style": "italic"
           },
           "number": {
@@ -3153,17 +3153,17 @@
             "color": "#eccd8f"
           },
           "function": {
-            "color": "#71a9ff"
+            "color": "#f78c5b"
           },
           "function.method": {
-            "color": "#b6d3fe"
+            "color": "#ffc3a9"
           },
           "function.macro": {
-            "color": "#71a9ff",
+            "color": "#f78c5b",
             "font_style": "italic"
           },
           "preproc": {
-            "color": "#71a9ff",
+            "color": "#f78c5b",
             "font_style": "italic"
           },
           "attribute": {
