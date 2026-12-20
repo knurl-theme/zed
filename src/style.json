@@ -155,7 +155,7 @@
 	],
 	"players": [
 		{
-			"cursor": "{link}",
+			"cursor": "{cursor}",
 			"background": "{link}",
 			"selection": "{selection}"
 		},
@@ -255,13 +255,13 @@
 			"font_style": "italic"
 		},
 		"keyword": {
-			"color": "{link}"
+			"color": "{keyword}"
 		},
 		"tag": {
-			"color": "{link}"
+			"color": "{keyword}"
 		},
 		"variable.special": {
-			"color": "{link}",
+			"color": "{keyword}",
 			"font_style": "italic"
 		},
 		"string": {
