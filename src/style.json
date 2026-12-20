@@ -147,9 +147,7 @@
 	"accents": [
 		"{link}",
 		"{function}",
-		"{member}",
 		"{number}",
-		"{meta}",
 		"{type}",
 		"{string}"
 	],
@@ -197,12 +195,10 @@
 	],
 	"syntax": {
 		"comment": {
-			"color": "{faint}",
-			"font_style": "italic"
+			"color": "{faint}"
 		},
 		"comment.doc": {
-			"color": "{faint}",
-			"font_style": "italic"
+			"color": "{faint}"
 		},
 		"hint": {
 			"color": "{faint}"
@@ -241,21 +237,19 @@
 			"color": "{text}"
 		},
 		"variable.parameter": {
-			"color": "{text}",
-			"font_style": "italic"
+			"color": "{text}"
 		},
 		"property": {
-			"color": "{member}"
+			"color": "{text}"
 		},
 		"namespace": {
-			"color": "{member-soft}"
+			"color": "{text}"
 		},
 		"module": {
-			"color": "{member-soft}"
+			"color": "{text}"
 		},
 		"variable.builtin": {
-			"color": "{member-soft}",
-			"font_style": "italic"
+			"color": "{text}"
 		},
 		"keyword": {
 			"color": "{keyword}"
@@ -264,8 +258,7 @@
 			"color": "{keyword}"
 		},
 		"variable.special": {
-			"color": "{keyword}",
-			"font_style": "italic"
+			"color": "{keyword}"
 		},
 		"string": {
 			"color": "{string}"
@@ -277,8 +270,7 @@
 			"color": "{string}"
 		},
 		"string.regex": {
-			"color": "{string}",
-			"font_style": "italic"
+			"color": "{string}"
 		},
 		"number": {
 			"color": "{number}"
@@ -290,16 +282,13 @@
 			"color": "{number}"
 		},
 		"constant": {
-			"color": "{number}",
-			"font_style": "italic"
+			"color": "{number}"
 		},
 		"variant": {
-			"color": "{number}",
-			"font_style": "italic"
+			"color": "{number}"
 		},
 		"string.special.symbol": {
-			"color": "{number}",
-			"font_style": "italic"
+			"color": "{number}"
 		},
 		"type": {
 			"color": "{type}"
@@ -314,51 +303,46 @@
 			"color": "{type}"
 		},
 		"type.interface": {
-			"color": "{type}",
-			"font_style": "italic"
+			"color": "{type}"
 		},
 		"concept": {
-			"color": "{type}",
-			"font_style": "italic"
+			"color": "{type}"
 		},
 		"enum": {
-			"color": "{type-soft}"
+			"color": "{type}"
 		},
 		"type.builtin": {
-			"color": "{type-soft}"
+			"color": "{type}"
 		},
 		"type.enum": {
-			"color": "{type-soft}"
+			"color": "{type}"
 		},
 		"function": {
 			"color": "{function}"
 		},
 		"function.method": {
-			"color": "{function-soft}"
+			"color": "{function}"
 		},
 		"function.macro": {
-			"color": "{function}",
-			"font_style": "italic"
+			"color": "{function}"
 		},
 		"preproc": {
-			"color": "{function}",
-			"font_style": "italic"
+			"color": "{function}"
 		},
 		"attribute": {
-			"color": "{meta}"
+			"color": "{function}"
 		},
 		"function.decorator": {
-			"color": "{meta}"
+			"color": "{function}"
 		},
 		"selector.pseudo": {
-			"color": "{meta}"
+			"color": "{type}"
 		},
 		"lifetime": {
-			"color": "{meta}",
-			"font_style": "italic"
+			"color": "{type}"
 		},
 		"label": {
-			"color": "{meta-soft}"
+			"color": "{text}"
 		},
 		"title": {
 			"color": "{heading}",
