@@ -4,8 +4,8 @@ Mid-century modernism for the working desk. A theme for [Zed](https://zed.dev), 
 
 <a href="https://knurl-theme.github.io">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/cobalt-dark.webp">
-    <img src="docs/screenshots/cobalt-light.webp" alt="Zed in Knurl Cobalt">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/poster-dark.webp">
+    <img src="docs/screenshots/poster-light.webp" alt="Zed in Knurl Poster">
   </picture>
 </a>
 
@@ -22,14 +22,14 @@ Then choose a light and a dark theme in your Zed settings. Zed follows your syst
 ```json
 "theme": {
   "mode": "system",
-  "light": "Knurl Cobalt Light",
-  "dark": "Knurl Cobalt Dark"
+  "light": "Knurl Poster Light",
+  "dark": "Knurl Poster Dark"
 }
 ```
 
 ## Details
 
-- **Accent.** Cobalt, Copper, Garnet or Malachite leads: keywords, links and the cursor. The rest of the window is gray.
+- **Siblings.** Poster, Brass, Enamel or Patina. Each one's color leads: keywords, links and selection. The rest of the window is gray.
 - **Code.** Strings, numbers, types, properties and functions each have a quiet color of their own.
 - **Contrast.** Code stays readable on the current line, selections, search matches and diffs. The build checks it.
 
