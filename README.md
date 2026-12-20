@@ -4,8 +4,8 @@ Mid-century modernism for the working desk. A theme for [Zed](https://zed.dev), 
 
 <a href="https://knurl-theme.github.io">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="screenshot-dark.png">
-    <img src="screenshot.png" alt="Zed in Knurl Cobalt">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/cobalt-dark.webp">
+    <img src="docs/screenshots/cobalt-light.webp" alt="Zed in Knurl Cobalt">
   </picture>
 </a>
 
