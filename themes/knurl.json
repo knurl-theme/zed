@@ -393,12 +393,12 @@
         "border.disabled": "#282b2c",
         "pane_group.border": "#282b2c",
         "scrollbar.track.border": "#282b2c",
-        "border.focused": "#e79f75",
-        "border.selected": "#e79f75",
-        "panel.focused_border": "#e79f75",
-        "text.accent": "#e79f75",
-        "icon.accent": "#e79f75",
-        "link_text.hover": "#e79f75",
+        "border.focused": "#ff917c",
+        "border.selected": "#ff917c",
+        "panel.focused_border": "#ff917c",
+        "text.accent": "#ff917c",
+        "icon.accent": "#ff917c",
+        "link_text.hover": "#ff917c",
         "border.transparent": "#00000000",
         "ghost_element.background": "#00000000",
         "ghost_element.disabled": "#00000000",
@@ -427,7 +427,7 @@
         "ghost_element.active": "#323536",
         "element.selected": "#352118",
         "ghost_element.selected": "#352118",
-        "drop_target.background": "#e79f7533",
+        "drop_target.background": "#ff917c33",
         "text": "#cbced0",
         "icon": "#cbced0",
         "editor.foreground": "#cbced0",
@@ -439,7 +439,7 @@
         "icon.disabled": "#9a9d9f",
         "icon.placeholder": "#9a9d9f",
         "terminal.dim_foreground": "#9a9d9f",
-        "editor.active_line_number": "#e79f75",
+        "editor.active_line_number": "#ff917c",
         "terminal.bright_foreground": "#ebeef0",
         "editor.hover_line_number": "#acafb1",
         "editor.line_number": "#888b8d",
@@ -475,9 +475,9 @@
         "terminal.ansi.blue": "#6eacff",
         "terminal.ansi.bright_blue": "#6eacff",
         "terminal.ansi.dim_blue": "#6eacffb3",
-        "terminal.ansi.magenta": "#e79f75",
-        "terminal.ansi.bright_magenta": "#e79f75",
-        "terminal.ansi.dim_magenta": "#e79f75b3",
+        "terminal.ansi.magenta": "#ff917c",
+        "terminal.ansi.bright_magenta": "#ff917c",
+        "terminal.ansi.dim_magenta": "#ff917cb3",
         "terminal.ansi.cyan": "#37b9c6",
         "terminal.ansi.bright_cyan": "#37b9c6",
         "terminal.ansi.dim_cyan": "#37b9c6b3",
@@ -534,7 +534,7 @@
         "unreachable.background": "#9a9d9f1f",
         "unreachable.border": "#9a9d9f40",
         "accents": [
-          "#e79f75",
+          "#ff917c",
           "#5c9bff",
           "#0aaf9d",
           "#e677ab",
@@ -545,7 +545,7 @@
         "players": [
           {
             "cursor": "#fb803b",
-            "background": "#e79f75",
+            "background": "#ff917c",
             "selection": "#482d22"
           },
           {
@@ -644,13 +644,13 @@
             "font_style": "italic"
           },
           "keyword": {
-            "color": "#e79f75"
+            "color": "#ff917c"
           },
           "tag": {
-            "color": "#e79f75"
+            "color": "#ff917c"
           },
           "variable.special": {
-            "color": "#e79f75",
+            "color": "#ff917c",
             "font_style": "italic"
           },
           "string": {
@@ -751,10 +751,10 @@
             "font_style": "italic"
           },
           "link_text": {
-            "color": "#e79f75"
+            "color": "#ff917c"
           },
           "link_uri": {
-            "color": "#e79f75"
+            "color": "#ff917c"
           },
           "diff.plus": {
             "color": "#64bd65"
@@ -1155,12 +1155,12 @@
         "border.disabled": "#292d2f",
         "pane_group.border": "#292d2f",
         "scrollbar.track.border": "#292d2f",
-        "border.focused": "#d5a95c",
-        "border.selected": "#d5a95c",
-        "panel.focused_border": "#d5a95c",
-        "text.accent": "#d5a95c",
-        "icon.accent": "#d5a95c",
-        "link_text.hover": "#d5a95c",
+        "border.focused": "#d0ac40",
+        "border.selected": "#d0ac40",
+        "panel.focused_border": "#d0ac40",
+        "text.accent": "#d0ac40",
+        "icon.accent": "#d0ac40",
+        "link_text.hover": "#d0ac40",
         "border.transparent": "#00000000",
         "ghost_element.background": "#00000000",
         "ghost_element.disabled": "#00000000",
@@ -1189,7 +1189,7 @@
         "ghost_element.active": "#333739",
         "element.selected": "#2f2511",
         "ghost_element.selected": "#2f2511",
-        "drop_target.background": "#d5a95c33",
+        "drop_target.background": "#d0ac4033",
         "text": "#cbced0",
         "icon": "#cbced0",
         "editor.foreground": "#cbced0",
@@ -1201,7 +1201,7 @@
         "icon.disabled": "#9a9d9f",
         "icon.placeholder": "#9a9d9f",
         "terminal.dim_foreground": "#9a9d9f",
-        "editor.active_line_number": "#d5a95c",
+        "editor.active_line_number": "#d0ac40",
         "terminal.bright_foreground": "#ebeef0",
         "editor.hover_line_number": "#acafb1",
         "editor.line_number": "#888b8d",
@@ -1237,9 +1237,9 @@
         "terminal.ansi.blue": "#6eacff",
         "terminal.ansi.bright_blue": "#6eacff",
         "terminal.ansi.dim_blue": "#6eacffb3",
-        "terminal.ansi.magenta": "#d5a95c",
-        "terminal.ansi.bright_magenta": "#d5a95c",
-        "terminal.ansi.dim_magenta": "#d5a95cb3",
+        "terminal.ansi.magenta": "#d0ac40",
+        "terminal.ansi.bright_magenta": "#d0ac40",
+        "terminal.ansi.dim_magenta": "#d0ac40b3",
         "terminal.ansi.cyan": "#37b9c6",
         "terminal.ansi.bright_cyan": "#37b9c6",
         "terminal.ansi.dim_cyan": "#37b9c6b3",
@@ -1296,7 +1296,7 @@
         "unreachable.background": "#9a9d9f1f",
         "unreachable.border": "#9a9d9f40",
         "accents": [
-          "#d5a95c",
+          "#d0ac40",
           "#689ef3",
           "#42ae9e",
           "#dd81ab",
@@ -1307,7 +1307,7 @@
         "players": [
           {
             "cursor": "#fd823d",
-            "background": "#d5a95c",
+            "background": "#d0ac40",
             "selection": "#413319"
           },
           {
@@ -1406,13 +1406,13 @@
             "font_style": "italic"
           },
           "keyword": {
-            "color": "#d5a95c"
+            "color": "#d0ac40"
           },
           "tag": {
-            "color": "#d5a95c"
+            "color": "#d0ac40"
           },
           "variable.special": {
-            "color": "#d5a95c",
+            "color": "#d0ac40",
             "font_style": "italic"
           },
           "string": {
@@ -1513,10 +1513,10 @@
             "font_style": "italic"
           },
           "link_text": {
-            "color": "#d5a95c"
+            "color": "#d0ac40"
           },
           "link_uri": {
-            "color": "#d5a95c"
+            "color": "#d0ac40"
           },
           "diff.plus": {
             "color": "#64bd65"
