@@ -211,16 +211,16 @@
 			"color": "{faint}"
 		},
 		"operator": {
-			"color": "{quiet}"
+			"color": "{text}"
 		},
 		"punctuation": {
-			"color": "{quiet}"
+			"color": "{text}"
 		},
 		"punctuation.bracket": {
-			"color": "{quiet}"
+			"color": "{text}"
 		},
 		"punctuation.delimiter": {
-			"color": "{quiet}"
+			"color": "{text}"
 		},
 		"punctuation.list_marker": {
 			"color": "{quiet}"
@@ -229,7 +229,7 @@
 			"color": "{quiet}"
 		},
 		"punctuation.special": {
-			"color": "{quiet}"
+			"color": "{text}"
 		},
 		"variable": {
 			"color": "{text}"
