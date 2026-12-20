@@ -44,8 +44,8 @@
         "element.hover": "#e1e1e1",
         "element.active": "#e1e1e1",
         "ghost_element.active": "#e1e1e1",
-        "element.selected": "#fcf0e9",
-        "ghost_element.selected": "#fcf0e9",
+        "element.selected": "#ebebeb",
+        "ghost_element.selected": "#ebebeb",
         "drop_target.background": "#9d1c0033",
         "text": "#3d3d3d",
         "icon": "#3d3d3d",
@@ -71,8 +71,8 @@
         "panel.indent_guide": "#e1e1e1",
         "editor.wrap_guide": "#e1e1e1",
         "editor.active_line.background": "#e1e1e166",
-        "editor.highlighted_line.background": "#fcf0e9",
-        "editor.document_highlight.bracket_background": "#fcf0e9",
+        "editor.highlighted_line.background": "#ebebeb",
+        "editor.document_highlight.bracket_background": "#ebebeb",
         "editor.document_highlight.read_background": "#f3dacd80",
         "editor.document_highlight.write_background": "#f3dacdb3",
         "search.match_background": "#fde89acc",
@@ -219,16 +219,16 @@
             "color": "#636363"
           },
           "operator": {
-            "color": "#666666"
+            "color": "#3d3d3d"
           },
           "punctuation": {
-            "color": "#666666"
+            "color": "#3d3d3d"
           },
           "punctuation.bracket": {
-            "color": "#666666"
+            "color": "#3d3d3d"
           },
           "punctuation.delimiter": {
-            "color": "#666666"
+            "color": "#3d3d3d"
           },
           "punctuation.list_marker": {
             "color": "#666666"
@@ -237,7 +237,7 @@
             "color": "#666666"
           },
           "punctuation.special": {
-            "color": "#666666"
+            "color": "#3d3d3d"
           },
           "variable": {
             "color": "#3d3d3d"
@@ -446,8 +446,8 @@
         "element.hover": "#3d3d3d",
         "element.active": "#3d3d3d",
         "ghost_element.active": "#3d3d3d",
-        "element.selected": "#352118",
-        "ghost_element.selected": "#352118",
+        "element.selected": "#333333",
+        "ghost_element.selected": "#333333",
         "drop_target.background": "#ff8f7933",
         "text": "#d4d4d4",
         "icon": "#d4d4d4",
@@ -473,8 +473,8 @@
         "panel.indent_guide": "#333333",
         "editor.wrap_guide": "#333333",
         "editor.active_line.background": "#3d3d3d66",
-        "editor.highlighted_line.background": "#352118",
-        "editor.document_highlight.bracket_background": "#352118",
+        "editor.highlighted_line.background": "#333333",
+        "editor.document_highlight.bracket_background": "#333333",
         "editor.document_highlight.read_background": "#492e2380",
         "editor.document_highlight.write_background": "#492e23b3",
         "search.match_background": "#4f3d09cc",
@@ -621,16 +621,16 @@
             "color": "#a1a1a1"
           },
           "operator": {
-            "color": "#b4b4b4"
+            "color": "#d4d4d4"
           },
           "punctuation": {
-            "color": "#b4b4b4"
+            "color": "#d4d4d4"
           },
           "punctuation.bracket": {
-            "color": "#b4b4b4"
+            "color": "#d4d4d4"
           },
           "punctuation.delimiter": {
-            "color": "#b4b4b4"
+            "color": "#d4d4d4"
           },
           "punctuation.list_marker": {
             "color": "#b4b4b4"
@@ -639,7 +639,7 @@
             "color": "#b4b4b4"
           },
           "punctuation.special": {
-            "color": "#b4b4b4"
+            "color": "#d4d4d4"
           },
           "variable": {
             "color": "#d4d4d4"
@@ -848,8 +848,8 @@
         "element.hover": "#e1e1e1",
         "element.active": "#e1e1e1",
         "ghost_element.active": "#e1e1e1",
-        "element.selected": "#f9f2e2",
-        "ghost_element.selected": "#f9f2e2",
+        "element.selected": "#ebebeb",
+        "ghost_element.selected": "#ebebeb",
         "drop_target.background": "#82590133",
         "text": "#3d3d3d",
         "icon": "#3d3d3d",
@@ -875,8 +875,8 @@
         "panel.indent_guide": "#e1e1e1",
         "editor.wrap_guide": "#e1e1e1",
         "editor.active_line.background": "#e1e1e166",
-        "editor.highlighted_line.background": "#f9f2e2",
-        "editor.document_highlight.bracket_background": "#f9f2e2",
+        "editor.highlighted_line.background": "#ebebeb",
+        "editor.document_highlight.bracket_background": "#ebebeb",
         "editor.document_highlight.read_background": "#eddebf80",
         "editor.document_highlight.write_background": "#eddebfb3",
         "search.match_background": "#fde89acc",
@@ -1023,16 +1023,16 @@
             "color": "#636363"
           },
           "operator": {
-            "color": "#666666"
+            "color": "#3d3d3d"
           },
           "punctuation": {
-            "color": "#666666"
+            "color": "#3d3d3d"
           },
           "punctuation.bracket": {
-            "color": "#666666"
+            "color": "#3d3d3d"
           },
           "punctuation.delimiter": {
-            "color": "#666666"
+            "color": "#3d3d3d"
           },
           "punctuation.list_marker": {
             "color": "#666666"
@@ -1041,7 +1041,7 @@
             "color": "#666666"
           },
           "punctuation.special": {
-            "color": "#666666"
+            "color": "#3d3d3d"
           },
           "variable": {
             "color": "#3d3d3d"
@@ -1250,8 +1250,8 @@
         "element.hover": "#3d3d3d",
         "element.active": "#3d3d3d",
         "ghost_element.active": "#3d3d3d",
-        "element.selected": "#2f2511",
-        "ghost_element.selected": "#2f2511",
+        "element.selected": "#333333",
+        "ghost_element.selected": "#333333",
         "drop_target.background": "#d5a90133",
         "text": "#d4d4d4",
         "icon": "#d4d4d4",
@@ -1277,8 +1277,8 @@
         "panel.indent_guide": "#333333",
         "editor.wrap_guide": "#333333",
         "editor.active_line.background": "#3d3d3d66",
-        "editor.highlighted_line.background": "#2f2511",
-        "editor.document_highlight.bracket_background": "#2f2511",
+        "editor.highlighted_line.background": "#333333",
+        "editor.document_highlight.bracket_background": "#333333",
         "editor.document_highlight.read_background": "#41331980",
         "editor.document_highlight.write_background": "#413319b3",
         "search.match_background": "#4f3d09cc",
@@ -1425,16 +1425,16 @@
             "color": "#a1a1a1"
           },
           "operator": {
-            "color": "#b4b4b4"
+            "color": "#d4d4d4"
           },
           "punctuation": {
-            "color": "#b4b4b4"
+            "color": "#d4d4d4"
           },
           "punctuation.bracket": {
-            "color": "#b4b4b4"
+            "color": "#d4d4d4"
           },
           "punctuation.delimiter": {
-            "color": "#b4b4b4"
+            "color": "#d4d4d4"
           },
           "punctuation.list_marker": {
             "color": "#b4b4b4"
@@ -1443,7 +1443,7 @@
             "color": "#b4b4b4"
           },
           "punctuation.special": {
-            "color": "#b4b4b4"
+            "color": "#d4d4d4"
           },
           "variable": {
             "color": "#d4d4d4"
@@ -1652,8 +1652,8 @@
         "element.hover": "#e1e1e1",
         "element.active": "#e1e1e1",
         "ghost_element.active": "#e1e1e1",
-        "element.selected": "#ecf3fd",
-        "ghost_element.selected": "#ecf3fd",
+        "element.selected": "#ebebeb",
+        "ghost_element.selected": "#ebebeb",
         "drop_target.background": "#294ecd33",
         "text": "#3d3d3d",
         "icon": "#3d3d3d",
@@ -1679,8 +1679,8 @@
         "panel.indent_guide": "#e1e1e1",
         "editor.wrap_guide": "#e1e1e1",
         "editor.active_line.background": "#e1e1e166",
-        "editor.highlighted_line.background": "#ecf3fd",
-        "editor.document_highlight.bracket_background": "#ecf3fd",
+        "editor.highlighted_line.background": "#ebebeb",
+        "editor.document_highlight.bracket_background": "#ebebeb",
         "editor.document_highlight.read_background": "#d0ddf180",
         "editor.document_highlight.write_background": "#d0ddf1b3",
         "search.match_background": "#fde89acc",
@@ -1827,16 +1827,16 @@
             "color": "#636363"
           },
           "operator": {
-            "color": "#666666"
+            "color": "#3d3d3d"
           },
           "punctuation": {
-            "color": "#666666"
+            "color": "#3d3d3d"
           },
           "punctuation.bracket": {
-            "color": "#666666"
+            "color": "#3d3d3d"
           },
           "punctuation.delimiter": {
-            "color": "#666666"
+            "color": "#3d3d3d"
           },
           "punctuation.list_marker": {
             "color": "#666666"
@@ -1845,7 +1845,7 @@
             "color": "#666666"
           },
           "punctuation.special": {
-            "color": "#666666"
+            "color": "#3d3d3d"
           },
           "variable": {
             "color": "#3d3d3d"
@@ -2054,8 +2054,8 @@
         "element.hover": "#3d3d3d",
         "element.active": "#3d3d3d",
         "ghost_element.active": "#3d3d3d",
-        "element.selected": "#1c2738",
-        "ghost_element.selected": "#1c2738",
+        "element.selected": "#333333",
+        "ghost_element.selected": "#333333",
         "drop_target.background": "#8aadfe33",
         "text": "#d4d4d4",
         "icon": "#d4d4d4",
@@ -2081,8 +2081,8 @@
         "panel.indent_guide": "#333333",
         "editor.wrap_guide": "#333333",
         "editor.active_line.background": "#3d3d3d66",
-        "editor.highlighted_line.background": "#1c2738",
-        "editor.document_highlight.bracket_background": "#1c2738",
+        "editor.highlighted_line.background": "#333333",
+        "editor.document_highlight.bracket_background": "#333333",
         "editor.document_highlight.read_background": "#28364d80",
         "editor.document_highlight.write_background": "#28364db3",
         "search.match_background": "#4f3d09cc",
@@ -2229,16 +2229,16 @@
             "color": "#a1a1a1"
           },
           "operator": {
-            "color": "#b4b4b4"
+            "color": "#d4d4d4"
           },
           "punctuation": {
-            "color": "#b4b4b4"
+            "color": "#d4d4d4"
           },
           "punctuation.bracket": {
-            "color": "#b4b4b4"
+            "color": "#d4d4d4"
           },
           "punctuation.delimiter": {
-            "color": "#b4b4b4"
+            "color": "#d4d4d4"
           },
           "punctuation.list_marker": {
             "color": "#b4b4b4"
@@ -2247,7 +2247,7 @@
             "color": "#b4b4b4"
           },
           "punctuation.special": {
-            "color": "#b4b4b4"
+            "color": "#d4d4d4"
           },
           "variable": {
             "color": "#d4d4d4"
@@ -2456,8 +2456,8 @@
         "element.hover": "#e1e1e1",
         "element.active": "#e1e1e1",
         "ghost_element.active": "#e1e1e1",
-        "element.selected": "#eaf7eb",
-        "ghost_element.selected": "#eaf7eb",
+        "element.selected": "#ebebeb",
+        "ghost_element.selected": "#ebebeb",
         "drop_target.background": "#006a2e33",
         "text": "#3d3d3d",
         "icon": "#3d3d3d",
@@ -2483,8 +2483,8 @@
         "panel.indent_guide": "#e1e1e1",
         "editor.wrap_guide": "#e1e1e1",
         "editor.active_line.background": "#e1e1e166",
-        "editor.highlighted_line.background": "#eaf7eb",
-        "editor.document_highlight.bracket_background": "#eaf7eb",
+        "editor.highlighted_line.background": "#ebebeb",
+        "editor.document_highlight.bracket_background": "#ebebeb",
         "editor.document_highlight.read_background": "#cde7d280",
         "editor.document_highlight.write_background": "#cde7d2b3",
         "search.match_background": "#fde89acc",
@@ -2631,16 +2631,16 @@
             "color": "#636363"
           },
           "operator": {
-            "color": "#666666"
+            "color": "#3d3d3d"
           },
           "punctuation": {
-            "color": "#666666"
+            "color": "#3d3d3d"
           },
           "punctuation.bracket": {
-            "color": "#666666"
+            "color": "#3d3d3d"
           },
           "punctuation.delimiter": {
-            "color": "#666666"
+            "color": "#3d3d3d"
           },
           "punctuation.list_marker": {
             "color": "#666666"
@@ -2649,7 +2649,7 @@
             "color": "#666666"
           },
           "punctuation.special": {
-            "color": "#666666"
+            "color": "#3d3d3d"
           },
           "variable": {
             "color": "#3d3d3d"
@@ -2858,8 +2858,8 @@
         "element.hover": "#3d3d3d",
         "element.active": "#3d3d3d",
         "ghost_element.active": "#3d3d3d",
-        "element.selected": "#172c1c",
-        "ghost_element.selected": "#172c1c",
+        "element.selected": "#333333",
+        "ghost_element.selected": "#333333",
         "drop_target.background": "#5cc67833",
         "text": "#d4d4d4",
         "icon": "#d4d4d4",
@@ -2885,8 +2885,8 @@
         "panel.indent_guide": "#333333",
         "editor.wrap_guide": "#333333",
         "editor.active_line.background": "#3d3d3d66",
-        "editor.highlighted_line.background": "#172c1c",
-        "editor.document_highlight.bracket_background": "#172c1c",
+        "editor.highlighted_line.background": "#333333",
+        "editor.document_highlight.bracket_background": "#333333",
         "editor.document_highlight.read_background": "#223d2780",
         "editor.document_highlight.write_background": "#223d27b3",
         "search.match_background": "#4f3d09cc",
@@ -3033,16 +3033,16 @@
             "color": "#a1a1a1"
           },
           "operator": {
-            "color": "#b4b4b4"
+            "color": "#d4d4d4"
           },
           "punctuation": {
-            "color": "#b4b4b4"
+            "color": "#d4d4d4"
           },
           "punctuation.bracket": {
-            "color": "#b4b4b4"
+            "color": "#d4d4d4"
           },
           "punctuation.delimiter": {
-            "color": "#b4b4b4"
+            "color": "#d4d4d4"
           },
           "punctuation.list_marker": {
             "color": "#b4b4b4"
@@ -3051,7 +3051,7 @@
             "color": "#b4b4b4"
           },
           "punctuation.special": {
-            "color": "#b4b4b4"
+            "color": "#d4d4d4"
           },
           "variable": {
             "color": "#d4d4d4"
