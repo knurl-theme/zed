@@ -1,7 +1,7 @@
 id = "knurl-theme"
 name = "Knurl Theme"
 description = "Mid-century modernism for the working desk. A light and dark theme for Zed."
-version = "1.0.5"
+version = "1.0.6"
 schema_version = 1
 authors = ["campfireshuffle"]
 repository = "https://github.com/knurl-theme/zed"
