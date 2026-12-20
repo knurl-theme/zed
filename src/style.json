@@ -250,6 +250,9 @@
 		"namespace": {
 			"color": "{member-soft}"
 		},
+		"module": {
+			"color": "{member-soft}"
+		},
 		"variable.builtin": {
 			"color": "{member-soft}",
 			"font_style": "italic"
@@ -314,6 +317,10 @@
 			"color": "{type}",
 			"font_style": "italic"
 		},
+		"concept": {
+			"color": "{type}",
+			"font_style": "italic"
+		},
 		"enum": {
 			"color": "{type-soft}"
 		},
@@ -346,6 +353,10 @@
 		"selector.pseudo": {
 			"color": "{meta}"
 		},
+		"lifetime": {
+			"color": "{meta}",
+			"font_style": "italic"
+		},
 		"label": {
 			"color": "{meta-soft}"
 		},
@@ -367,8 +378,18 @@
 		"link_uri": {
 			"color": "{link}"
 		},
+		"markup.heading": {
+			"color": "{heading}",
+			"font_weight": 700
+		},
+		"markup.link.url": {
+			"color": "{link}"
+		},
 		"diff.plus": {
 			"color": "{green}"
+		},
+		"diff.delta": {
+			"color": "{blue}"
 		},
 		"diff.minus": {
 			"color": "{red}"

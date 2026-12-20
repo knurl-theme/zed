@@ -258,6 +258,9 @@
           "namespace": {
             "color": "#26544d"
           },
+          "module": {
+            "color": "#26544d"
+          },
           "variable.builtin": {
             "color": "#26544d",
             "font_style": "italic"
@@ -322,6 +325,10 @@
             "color": "#7f5d00",
             "font_style": "italic"
           },
+          "concept": {
+            "color": "#7f5d00",
+            "font_style": "italic"
+          },
           "enum": {
             "color": "#5d4a22"
           },
@@ -354,6 +361,10 @@
           "selector.pseudo": {
             "color": "#7c48b8"
           },
+          "lifetime": {
+            "color": "#7c48b8",
+            "font_style": "italic"
+          },
           "label": {
             "color": "#5a3f7d"
           },
@@ -375,8 +386,18 @@
           "link_uri": {
             "color": "#931a00"
           },
+          "markup.heading": {
+            "color": "#1d1f20",
+            "font_weight": 700
+          },
+          "markup.link.url": {
+            "color": "#931a00"
+          },
           "diff.plus": {
             "color": "#15761f"
+          },
+          "diff.delta": {
+            "color": "#0063c9"
           },
           "diff.minus": {
             "color": "#cd1526"
@@ -639,6 +660,9 @@
           "namespace": {
             "color": "#96dccf"
           },
+          "module": {
+            "color": "#96dccf"
+          },
           "variable.builtin": {
             "color": "#96dccf",
             "font_style": "italic"
@@ -703,6 +727,10 @@
             "color": "#f8c147",
             "font_style": "italic"
           },
+          "concept": {
+            "color": "#f8c147",
+            "font_style": "italic"
+          },
           "enum": {
             "color": "#ebcb8b"
           },
@@ -735,6 +763,10 @@
           "selector.pseudo": {
             "color": "#b189ea"
           },
+          "lifetime": {
+            "color": "#b189ea",
+            "font_style": "italic"
+          },
           "label": {
             "color": "#dbc5ff"
           },
@@ -756,8 +788,18 @@
           "link_uri": {
             "color": "#f39784"
           },
+          "markup.heading": {
+            "color": "#ebeef0",
+            "font_weight": 700
+          },
+          "markup.link.url": {
+            "color": "#f39784"
+          },
           "diff.plus": {
             "color": "#64bd65"
+          },
+          "diff.delta": {
+            "color": "#6eacff"
           },
           "diff.minus": {
             "color": "#ff5c59"
@@ -1020,6 +1062,9 @@
           "namespace": {
             "color": "#26544d"
           },
+          "module": {
+            "color": "#26544d"
+          },
           "variable.builtin": {
             "color": "#26544d",
             "font_style": "italic"
@@ -1084,6 +1129,10 @@
             "color": "#8d2d00",
             "font_style": "italic"
           },
+          "concept": {
+            "color": "#8d2d00",
+            "font_style": "italic"
+          },
           "enum": {
             "color": "#743d2a"
           },
@@ -1116,6 +1165,10 @@
           "selector.pseudo": {
             "color": "#784fab"
           },
+          "lifetime": {
+            "color": "#784fab",
+            "font_style": "italic"
+          },
           "label": {
             "color": "#584276"
           },
@@ -1137,8 +1190,18 @@
           "link_uri": {
             "color": "#825901"
           },
+          "markup.heading": {
+            "color": "#1e2123",
+            "font_weight": 700
+          },
+          "markup.link.url": {
+            "color": "#825901"
+          },
           "diff.plus": {
             "color": "#15761f"
+          },
+          "diff.delta": {
+            "color": "#0063c9"
           },
           "diff.minus": {
             "color": "#cd1526"
@@ -1401,6 +1464,9 @@
           "namespace": {
             "color": "#a1dacf"
           },
+          "module": {
+            "color": "#a1dacf"
+          },
           "variable.builtin": {
             "color": "#a1dacf",
             "font_style": "italic"
@@ -1465,6 +1531,10 @@
             "color": "#f48e74",
             "font_style": "italic"
           },
+          "concept": {
+            "color": "#f48e74",
+            "font_style": "italic"
+          },
           "enum": {
             "color": "#ffc1b1"
           },
@@ -1497,6 +1567,10 @@
           "selector.pseudo": {
             "color": "#af8fdf"
           },
+          "lifetime": {
+            "color": "#af8fdf",
+            "font_style": "italic"
+          },
           "label": {
             "color": "#d9c7f9"
           },
@@ -1518,8 +1592,18 @@
           "link_uri": {
             "color": "#d0ac40"
           },
+          "markup.heading": {
+            "color": "#ebeef0",
+            "font_weight": 700
+          },
+          "markup.link.url": {
+            "color": "#d0ac40"
+          },
           "diff.plus": {
             "color": "#64bd65"
+          },
+          "diff.delta": {
+            "color": "#6eacff"
           },
           "diff.minus": {
             "color": "#ff5c59"
@@ -1782,6 +1866,9 @@
           "namespace": {
             "color": "#26544d"
           },
+          "module": {
+            "color": "#26544d"
+          },
           "variable.builtin": {
             "color": "#26544d",
             "font_style": "italic"
@@ -1846,6 +1933,10 @@
             "color": "#7e5b00",
             "font_style": "italic"
           },
+          "concept": {
+            "color": "#7e5b00",
+            "font_style": "italic"
+          },
           "enum": {
             "color": "#5d4921"
           },
@@ -1878,6 +1969,10 @@
           "selector.pseudo": {
             "color": "#8e3b89"
           },
+          "lifetime": {
+            "color": "#8e3b89",
+            "font_style": "italic"
+          },
           "label": {
             "color": "#6b3c67"
           },
@@ -1899,8 +1994,18 @@
           "link_uri": {
             "color": "#2447c5"
           },
+          "markup.heading": {
+            "color": "#1a1e23",
+            "font_weight": 700
+          },
+          "markup.link.url": {
+            "color": "#2447c5"
+          },
           "diff.plus": {
             "color": "#15761f"
+          },
+          "diff.delta": {
+            "color": "#0063c9"
           },
           "diff.minus": {
             "color": "#cd1526"
@@ -2163,6 +2268,9 @@
           "namespace": {
             "color": "#99dbcf"
           },
+          "module": {
+            "color": "#99dbcf"
+          },
           "variable.builtin": {
             "color": "#99dbcf",
             "font_style": "italic"
@@ -2227,6 +2335,10 @@
             "color": "#f6c251",
             "font_style": "italic"
           },
+          "concept": {
+            "color": "#f6c251",
+            "font_style": "italic"
+          },
           "enum": {
             "color": "#eacb8f"
           },
@@ -2259,6 +2371,10 @@
           "selector.pseudo": {
             "color": "#d58ecf"
           },
+          "lifetime": {
+            "color": "#d58ecf",
+            "font_style": "italic"
+          },
           "label": {
             "color": "#edc1e8"
           },
@@ -2280,8 +2396,18 @@
           "link_uri": {
             "color": "#92aff0"
           },
+          "markup.heading": {
+            "color": "#eceef0",
+            "font_weight": 700
+          },
+          "markup.link.url": {
+            "color": "#92aff0"
+          },
           "diff.plus": {
             "color": "#64bd65"
+          },
+          "diff.delta": {
+            "color": "#6eacff"
           },
           "diff.minus": {
             "color": "#ff5c59"
@@ -2544,6 +2670,9 @@
           "namespace": {
             "color": "#7b3922"
           },
+          "module": {
+            "color": "#7b3922"
+          },
           "variable.builtin": {
             "color": "#7b3922",
             "font_style": "italic"
@@ -2608,6 +2737,10 @@
             "color": "#805e01",
             "font_style": "italic"
           },
+          "concept": {
+            "color": "#805e01",
+            "font_style": "italic"
+          },
           "enum": {
             "color": "#5d4a22"
           },
@@ -2640,6 +2773,10 @@
           "selector.pseudo": {
             "color": "#7653a4"
           },
+          "lifetime": {
+            "color": "#7653a4",
+            "font_style": "italic"
+          },
           "label": {
             "color": "#564371"
           },
@@ -2661,8 +2798,18 @@
           "link_uri": {
             "color": "#026864"
           },
+          "markup.heading": {
+            "color": "#1c2221",
+            "font_weight": 700
+          },
+          "markup.link.url": {
+            "color": "#026864"
+          },
           "diff.plus": {
             "color": "#15761f"
+          },
+          "diff.delta": {
+            "color": "#0063c9"
           },
           "diff.minus": {
             "color": "#cd1526"
@@ -2925,6 +3072,9 @@
           "namespace": {
             "color": "#f8c4ad"
           },
+          "module": {
+            "color": "#f8c4ad"
+          },
           "variable.builtin": {
             "color": "#f8c4ad",
             "font_style": "italic"
@@ -2989,6 +3139,10 @@
             "color": "#edc470",
             "font_style": "italic"
           },
+          "concept": {
+            "color": "#edc470",
+            "font_style": "italic"
+          },
           "enum": {
             "color": "#e5cd9d"
           },
@@ -3021,6 +3175,10 @@
           "selector.pseudo": {
             "color": "#ad90d9"
           },
+          "lifetime": {
+            "color": "#ad90d9",
+            "font_style": "italic"
+          },
           "label": {
             "color": "#d9c8f5"
           },
@@ -3042,8 +3200,18 @@
           "link_uri": {
             "color": "#69beb8"
           },
+          "markup.heading": {
+            "color": "#ebeeee",
+            "font_weight": 700
+          },
+          "markup.link.url": {
+            "color": "#69beb8"
+          },
           "diff.plus": {
             "color": "#64bd65"
+          },
+          "diff.delta": {
+            "color": "#6eacff"
           },
           "diff.minus": {
             "color": "#ff5c59"
