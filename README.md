@@ -2,12 +2,9 @@
 
 Mid-century modernism for the working desk. A theme for [Zed](https://zed.dev), in light and dark.
 
-<a href="https://knurl-theme.github.io">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/poster-dark.webp">
-    <img src="docs/screenshots/poster-light.webp" alt="Zed in Knurl Poster">
-  </picture>
-</a>
+[![Zed in Knurl Poster, light and dark](https://knurl-theme.github.io/zed/readme.webp)](https://knurl-theme.github.io/#zed)
+
+[See all four themes](https://knurl-theme.github.io/#zed)
 
 ## Install
 
